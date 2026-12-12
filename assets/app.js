@@ -202,7 +202,7 @@
     return `<article class="card law${memoClass(it)}" data-id="${esc(it.id)}">
       <div class="card-top">
         <span class="badge gold">${esc(it.field)}</span>
-        <span class="badge plain">${esc(it.lawShort || it.law)}</span>
+        ${(it.lawShort && it.lawShort !== it.field) ? `<span class="badge plain">${esc(it.lawShort)}</span>` : ""}
         ${catBadge}
         <span class="spacer"></span>${starBtn(it)}
       </div>
