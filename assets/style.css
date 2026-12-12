@@ -167,6 +167,7 @@ kbd {
 }
 .tab:hover { color: var(--text-2); }
 .tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.t-short { display: none; }
 .tab em {
   font-style: normal; font-family: var(--mono); font-size: 11px; font-weight: 600;
   color: var(--muted); margin-left: 4px; vertical-align: 1px;
@@ -323,6 +324,12 @@ main { max-width: 1280px; margin: 0 auto; padding: 6px 16px 72px; }
 /* ---------- responsive ---------- */
 @media (max-width: 760px) {
   .topbar { position: static; padding-top: 8px; }
+  .t-full { display: none; }
+  .t-short { display: inline; }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .hstat { min-width: 0; padding: 9px 11px 10px; border-radius: 12px; }
+  .hstat b { font-size: 17px; }
+  .hstat span { font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .topbar-inner { gap: 10px; }
   .brand-text small { display: none; }
   .tools { width: 100%; margin-left: 0; }
