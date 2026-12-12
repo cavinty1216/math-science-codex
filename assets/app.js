@@ -158,7 +158,7 @@
         <span class="spacer"></span>${starBtn(it)}
       </div>
       <h4>${esc(it.title)}</h4>
-      <div class="formula">$$${it.tex}$$${veil()}</div>
+      <div class="formula">$$${esc(it.tex)}$$${veil()}</div>
       <p class="desc">${esc(it.desc)}</p>
       ${it.ex ? `<div class="block"><b>예</b>${esc(it.ex)}</div>` : ""}
       ${it.tip ? `<div class="block warn"><b>포인트</b>${esc(it.tip)}</div>` : ""}
