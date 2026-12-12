@@ -376,7 +376,7 @@
   let savedTheme = null;
   try { savedTheme = localStorage.getItem(KEY_THEME); } catch (e) {}
   if (!savedTheme) {
-    savedTheme = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    savedTheme = "dark";
   }
   setTheme(savedTheme);
   themeBtn.addEventListener("click", () => setTheme(rootEl.dataset.theme === "dark" ? "light" : "dark"));
