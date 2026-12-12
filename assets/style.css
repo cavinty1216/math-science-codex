@@ -326,6 +326,9 @@ main { max-width: 1280px; margin: 0 auto; padding: 6px 16px 72px; }
   .topbar { position: static; padding-top: 8px; }
   .t-full { display: none; }
   .t-short { display: inline; }
+  .tabs { flex-wrap: wrap; overflow: visible; gap: 2px; }
+  .tab { padding: 8px 9px 11px; font-size: 12.8px; }
+  .tab em { font-size: 10px; margin-left: 2px; }
   .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .hstat { min-width: 0; padding: 9px 11px 10px; border-radius: 12px; }
   .hstat b { font-size: 17px; }
